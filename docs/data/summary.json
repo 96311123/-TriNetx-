@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-25T15:29:17+00:00",
+ "generated_at": "2026-11-30T08:15:36+00:00",
  "query": "(Tzu Chi[ad] OR \"Buddhist Tzu Chi\"[ad] OR \"Tzu-Chi\"[ad] OR \"Dalin Tzu Chi\"[ad] OR \"Taipei Tzu Chi\"[ad] OR \"Hualien Tzu Chi\"[ad] OR \"Tzu Chi University\"[ad] OR \"Tzu Chi Medical Foundation\"[ad]) AND (TriNetX[tiab] OR \"TriNetX\"[All Fields] OR \"TriNetX Research Network\"[tiab])",
  "query_translation": "(\"Tzu-Chi\"[Affiliation] OR \"Buddhist Tzu Chi\"[Affiliation] OR \"Tzu-Chi\"[Affiliation] OR \"Dalin Tzu Chi\"[Affiliation] OR \"Taipei Tzu Chi\"[Affiliation] OR \"Hualien Tzu Chi\"[Affiliation] OR \"Tzu Chi University\"[Affiliation] OR \"Tzu Chi Medical Foundation\"[Affiliation]) AND (\"TriNetX\"[Title/Abstract] OR \"TriNetX\"[All Fields] OR \"TriNetX Research Network\"[Title/Abstract])",
- "pubmed_count": 119,
- "n_articles": 119,
+ "pubmed_count": 121,
+ "n_articles": 121,
  "n_tzu_chi_university": 29,
  "campus_table": [
   {
@@ -15,10 +15,10 @@
   },
   {
    "campus": "大林慈濟醫院",
-   "articles": 15,
-   "first_author_articles": 13,
+   "articles": 16,
+   "first_author_articles": 14,
    "corresponding_author_articles": 7,
-   "author_slots": 33
+   "author_slots": 34
   },
   {
    "campus": "台北慈濟醫院",
@@ -29,10 +29,10 @@
   },
   {
    "campus": "台中慈濟醫院",
-   "articles": 17,
+   "articles": 18,
    "first_author_articles": 1,
-   "corresponding_author_articles": 11,
-   "author_slots": 18
+   "corresponding_author_articles": 12,
+   "author_slots": 19
   },
   {
    "campus": "慈濟大學",
@@ -57,13 +57,17 @@
   },
   {
    "year": "2026",
-   "articles": 80
+   "articles": 82
   }
  ],
  "top_journals": [
   {
    "journal": "International journal of medical sciences",
    "articles": 4
+  },
+  {
+   "journal": "Medicina (Kaunas, Lithuania)",
+   "articles": 3
   },
   {
    "journal": "Brain, behavior, and immunity",
@@ -86,6 +90,10 @@
    "articles": 3
   },
   {
+   "journal": "Therapeutic advances in endocrinology and metabolism",
+   "articles": 2
+  },
+  {
    "journal": "BMC geriatrics",
    "articles": 2
   },
@@ -102,10 +110,6 @@
    "articles": 2
   },
   {
-   "journal": "Medicina (Kaunas, Lithuania)",
-   "articles": 2
-  },
-  {
    "journal": "JCO oncology practice",
    "articles": 2
   },
@@ -116,17 +120,13 @@
   {
    "journal": "Journal of gastrointestinal cancer",
    "articles": 2
-  },
-  {
-   "journal": "Journal of clinical medicine",
-   "articles": 2
   }
  ],
  "note_counting": "一篇文章若有多個院區的作者，會在每個院區各計一次；第一作者/通訊作者若有多重隸屬亦各計一次。",
  "corresponding_sources": [
   {
    "source": "PMC全文",
-   "articles": 52
+   "articles": 54
   },
   {
    "source": "OpenAlex",
