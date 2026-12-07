@@ -4568,7 +4568,7 @@
     }
    ],
    "citations": 0,
-   "fetched_at": "2026-11-25T15:29:17+00:00",
+   "fetched_at": "2026-12-07T08:01:25+00:00",
    "license": [
     "https://www.springernature.com/gp/researchers/text-and-data-mining"
    ],
@@ -4659,6 +4659,132 @@
    "publisher": "SAGE Publications",
    "status": "ok",
    "type": "journal-article"
+  },
+  "43120867": {
+   "authors": [
+    {
+     "family": "Hung",
+     "given": "Chuan-Sheng",
+     "orcid": "",
+     "sequence": "first"
+    },
+    {
+     "family": "Chang",
+     "given": "Yang-Pei",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Lin",
+     "given": "Chun-Hung Richard",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Tung",
+     "given": "Chun-Liong",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Tsai",
+     "given": "Tsung-Huang",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Chu",
+     "given": "Ya-Lan",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Yang",
+     "given": "Ya-Hui",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Ho",
+     "given": "Pei-Shan",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Tsai",
+     "given": "Jui-Hsiu",
+     "orcid": "0000-0001-7335-4131",
+     "sequence": "additional"
+    }
+   ],
+   "citations": 0,
+   "fetched_at": "2026-12-07T08:01:25+00:00",
+   "license": [
+    "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+   ],
+   "publisher": "SAGE Publications",
+   "status": "ok",
+   "type": "journal-article"
+  },
+  "43126253": {
+   "authors": [
+    {
+     "family": "Huang",
+     "given": "Tzu-Shan",
+     "orcid": "",
+     "sequence": "first"
+    },
+    {
+     "family": "Chang",
+     "given": "Ho-Hsiang",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Chao",
+     "given": "Jo-Yen",
+     "orcid": "0000-0002-4036-6280",
+     "sequence": "additional"
+    },
+    {
+     "family": "Lin",
+     "given": "Wei-Ren",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Yang",
+     "given": "Chen-Yi",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Chang",
+     "given": "Yi-Hsin",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Ou",
+     "given": "Huang-Tz",
+     "orcid": "",
+     "sequence": "additional"
+    },
+    {
+     "family": "Lin",
+     "given": "Wei-Hung",
+     "orcid": "0000-0003-3690-627X",
+     "sequence": "additional"
+    }
+   ],
+   "citations": 0,
+   "fetched_at": "2026-12-07T08:01:24+00:00",
+   "license": [
+    "https://www.elsevier.com/tdm/userlicense/1.0/"
+   ],
+   "publisher": "Elsevier BV",
+   "status": "ok",
+   "type": "journal-article"
   }
  },
  "openalex": {
@@ -4693,7 +4819,7 @@
      "position": "middle"
     },
     {
-     "display_name": "DA-TIAN BAU",
+     "display_name": "Da-Tian Bau",
      "is_corresponding": false,
      "name": "DA-TIAN BAU",
      "orcid": "",
@@ -4701,25 +4827,25 @@
     },
     {
      "display_name": "Yu‐Nan Huang",
-     "is_corresponding": false,
+     "is_corresponding": true,
      "name": "YU-NAN HUANG",
      "orcid": "0000-0003-1688-1685",
      "position": "middle"
     },
     {
      "display_name": "Pen‐Hua Su",
-     "is_corresponding": false,
+     "is_corresponding": true,
      "name": "PEN-HUA SU",
      "orcid": "0000-0003-4174-5036",
      "position": "last"
     }
    ],
    "cited_by_count": 1,
-   "fetched_at": "2026-11-17T08:08:25+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W4388034536",
    "pmcid": "PMC10621449",
    "source_id": "S115443242",
-   "status": "nocorr"
+   "status": "ok"
   },
   "38878041": {
    "authors": [
@@ -4965,7 +5091,7 @@
     }
    ],
    "cited_by_count": 11,
-   "fetched_at": "2026-11-17T08:08:25+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W4404672948",
    "pmcid": "",
    "source_id": "S45720283",
@@ -5391,8 +5517,8 @@
      "position": "last"
     }
    ],
-   "cited_by_count": 42,
-   "fetched_at": "2026-11-17T08:08:25+00:00",
+   "cited_by_count": 45,
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W4411413351",
    "pmcid": "PMC12177727",
    "source_id": "S146641495",
@@ -6392,7 +6518,7 @@
     }
    ],
    "cited_by_count": 3,
-   "fetched_at": "2026-11-17T08:08:24+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W4415333255",
    "pmcid": "",
    "source_id": "S1995308",
@@ -6439,8 +6565,8 @@
      "position": "last"
     }
    ],
-   "cited_by_count": 3,
-   "fetched_at": "2026-11-17T08:08:24+00:00",
+   "cited_by_count": 2,
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W4415717868",
    "pmcid": "",
    "source_id": "S96726197",
@@ -6609,18 +6735,18 @@
     },
     {
      "display_name": "Joshua Wang",
-     "is_corresponding": false,
+     "is_corresponding": true,
      "name": "Joshua Wang",
      "orcid": "0000-0002-9458-5665",
      "position": "last"
     }
    ],
    "cited_by_count": 1,
-   "fetched_at": "2026-11-17T08:08:24+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W4416323410",
    "pmcid": "",
    "source_id": "S43436036",
-   "status": "nocorr"
+   "status": "ok"
   },
   "41344335": {
    "authors": [
@@ -6769,18 +6895,18 @@
     },
     {
      "display_name": "Cho‐Hao Lee",
-     "is_corresponding": false,
+     "is_corresponding": true,
      "name": "Cho-Hao Lee",
      "orcid": "0000-0002-6061-5168",
      "position": "last"
     }
    ],
    "cited_by_count": 3,
-   "fetched_at": "2026-11-17T08:08:24+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W4417173817",
    "pmcid": "",
    "source_id": "S4210202425",
-   "status": "nocorr"
+   "status": "ok"
   },
   "41364963": {
    "authors": [
@@ -8021,7 +8147,7 @@
      "position": "middle"
     },
     {
-     "display_name": "Li-Ting Kao",
+     "display_name": "Li‐Ting Kao",
      "is_corresponding": false,
      "name": "Li-Ting Kao",
      "orcid": "0000-0003-0692-7408",
@@ -8064,18 +8190,18 @@
     },
     {
      "display_name": "C L Lee",
-     "is_corresponding": false,
+     "is_corresponding": true,
      "name": "Cho-Hao Lee",
      "orcid": "0000-0002-6061-5168",
      "position": "last"
     }
    ],
    "cited_by_count": 0,
-   "fetched_at": "2026-11-17T08:08:23+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W7160404689",
    "pmcid": "",
    "source_id": "S4210202425",
-   "status": "nocorr"
+   "status": "ok"
   },
   "42121573": {
    "authors": [
@@ -8517,7 +8643,7 @@
     }
    ],
    "cited_by_count": 0,
-   "fetched_at": "2026-11-17T08:08:23+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W7165863206",
    "pmcid": "",
    "source_id": "S52165136",
@@ -8783,7 +8909,7 @@
     }
    ],
    "cited_by_count": 0,
-   "fetched_at": "2026-11-17T08:08:23+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W7171497662",
    "pmcid": "PMC13668229",
    "source_id": "S184267533",
@@ -9108,7 +9234,7 @@
     }
    ],
    "cited_by_count": 1,
-   "fetched_at": "2026-11-17T08:08:23+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "openalex_id": "W7203895563",
    "pmcid": "",
    "source_id": "S43893605",
@@ -9446,7 +9572,7 @@
    "status": "ok"
   },
   "43043994": {
-   "fetched_at": "2026-11-23T07:32:00+00:00",
+   "fetched_at": "2026-12-07T08:01:24+00:00",
    "status": "miss"
   },
   "43046176": {
@@ -9590,6 +9716,145 @@
   "43106982": {
    "fetched_at": "2026-11-30T08:12:53+00:00",
    "status": "miss"
+  },
+  "43120867": {
+   "authors": [
+    {
+     "display_name": "Chuan-Sheng Hung",
+     "is_corresponding": false,
+     "name": "Chuan-Sheng Hung",
+     "orcid": "0009-0008-6290-0967",
+     "position": "first"
+    },
+    {
+     "display_name": "Yang‐Pei Chang",
+     "is_corresponding": false,
+     "name": "Yang-Pei Chang",
+     "orcid": "0000-0002-1021-2643",
+     "position": "middle"
+    },
+    {
+     "display_name": "Chun‐Hung Richard Lin",
+     "is_corresponding": false,
+     "name": "Chun-Hung Richard Lin",
+     "orcid": "0000-0003-0840-394X",
+     "position": "middle"
+    },
+    {
+     "display_name": "Chun-Liong Tung",
+     "is_corresponding": false,
+     "name": "Chun-Liong Tung",
+     "orcid": "0000-0003-4472-6228",
+     "position": "middle"
+    },
+    {
+     "display_name": "Tsung-Huang Tsai",
+     "is_corresponding": false,
+     "name": "Tsung-Huang Tsai",
+     "orcid": "",
+     "position": "middle"
+    },
+    {
+     "display_name": "Ya-Lan Chu",
+     "is_corresponding": false,
+     "name": "Ya-Lan Chu",
+     "orcid": "",
+     "position": "middle"
+    },
+    {
+     "display_name": "Ya-Hui Yang",
+     "is_corresponding": false,
+     "name": "Ya-Hui Yang",
+     "orcid": "",
+     "position": "middle"
+    },
+    {
+     "display_name": "Pei‐Shan Ho",
+     "is_corresponding": false,
+     "name": "Pei-Shan Ho",
+     "orcid": "0000-0002-0860-1690",
+     "position": "middle"
+    },
+    {
+     "display_name": "Jui‐Hsiu Tsai",
+     "is_corresponding": true,
+     "name": "Jui-Hsiu Tsai",
+     "orcid": "0000-0001-7335-4131",
+     "position": "last"
+    }
+   ],
+   "cited_by_count": 0,
+   "fetched_at": "2026-12-07T08:01:24+00:00",
+   "openalex_id": "W7115168521",
+   "pmcid": "",
+   "source_id": "S136368880",
+   "status": "ok"
+  },
+  "43126253": {
+   "authors": [
+    {
+     "display_name": "Tzu-Shan Huang",
+     "is_corresponding": false,
+     "name": "Tzu-Shan Huang",
+     "orcid": "0009-0007-2490-2841",
+     "position": "first"
+    },
+    {
+     "display_name": "Ho-Hsiang Chang",
+     "is_corresponding": false,
+     "name": "Ho-Hsiang Chang",
+     "orcid": "",
+     "position": "middle"
+    },
+    {
+     "display_name": "Jo-Yen Chao",
+     "is_corresponding": false,
+     "name": "Jo-Yen Chao",
+     "orcid": "0000-0002-4036-6280",
+     "position": "middle"
+    },
+    {
+     "display_name": "Wei-Ren Lin",
+     "is_corresponding": false,
+     "name": "Wei-Ren Lin",
+     "orcid": "0000-0002-8763-4609",
+     "position": "middle"
+    },
+    {
+     "display_name": "Chen‐Yi Yang",
+     "is_corresponding": false,
+     "name": "Chen-Yi Yang",
+     "orcid": "0000-0002-2107-3407",
+     "position": "middle"
+    },
+    {
+     "display_name": "Yi-Hsin Chang",
+     "is_corresponding": false,
+     "name": "Yi-Hsin Chang",
+     "orcid": "0009-0003-0948-8508",
+     "position": "middle"
+    },
+    {
+     "display_name": "Huang‐Tz Ou",
+     "is_corresponding": true,
+     "name": "Huang-Tz Ou",
+     "orcid": "0000-0002-5475-7848",
+     "position": "middle"
+    },
+    {
+     "display_name": "Wei‐Hung Lin",
+     "is_corresponding": true,
+     "name": "Wei-Hung Lin",
+     "orcid": "0000-0003-3690-627X",
+     "position": "last"
+    }
+   ],
+   "cited_by_count": 0,
+   "fetched_at": "2026-12-07T08:01:24+00:00",
+   "openalex_id": "W7242113454",
+   "pmcid": "",
+   "source_id": "S171311646",
+   "status": "ok"
   }
  },
  "pmc": {
@@ -10590,6 +10855,12 @@
    "fetched_at": "2026-11-17T08:08:25+00:00",
    "impact_factor": 1.92,
    "name": "International Journal of Urology",
+   "status": "ok"
+  },
+  "S136368880": {
+   "fetched_at": "2026-12-07T08:01:24+00:00",
+   "impact_factor": 6.76,
+   "name": "Journal of Psychopharmacology",
    "status": "ok"
   },
   "S139075330": {

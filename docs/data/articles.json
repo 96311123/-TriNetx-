@@ -1,5 +1,456 @@
 [
  {
+  "pmid": "43126253",
+  "title": "Tirzepatide versus GLP-1 receptor agonists and risk of major adverse kidney and cardiovascular events, and mortality in patients with type 2 diabetes and chronic kidney disease: a target trial emulation cohort study.",
+  "journal": "Diabetes research and clinical practice",
+  "journal_abbr": "Diabetes Res Clin Pract",
+  "year": "2026",
+  "month": "Dec",
+  "volume": "",
+  "issue": "",
+  "pages": "113699",
+  "doi": "10.1016/j.diabres.2026.113699",
+  "pmc": "",
+  "entrez_date": "2026-12-02",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "authors": [
+   {
+    "name": "Tzu-Shan Huang",
+    "last": "Huang",
+    "fore": "Tzu-Shan",
+    "initials": "TS",
+    "affiliations": [
+     "Department of Internal Medicine, College of Medicine, National Cheng Kung University Hospital, National Cheng Kung University, Tainan, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0009-0007-2490-2841",
+    "campuses": [],
+    "emails": [],
+    "position": 1,
+    "is_first": true,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Ho-Hsiang Chang",
+    "last": "Chang",
+    "fore": "Ho-Hsiang",
+    "initials": "HH",
+    "affiliations": [
+     "Division of Nephrology, Hualien Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation, Hualien, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "",
+    "campuses": [
+     "花蓮慈濟醫院"
+    ],
+    "emails": [],
+    "position": 2,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Jo-Yen Chao",
+    "last": "Chao",
+    "fore": "Jo-Yen",
+    "initials": "JY",
+    "affiliations": [
+     "Department of Internal Medicine, College of Medicine, National Cheng Kung University Hospital, National Cheng Kung University, Tainan, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0000-0002-4036-6280",
+    "campuses": [],
+    "emails": [],
+    "position": 3,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Wei-Ren Lin",
+    "last": "Lin",
+    "fore": "Wei-Ren",
+    "initials": "WR",
+    "affiliations": [
+     "Department of Internal Medicine, College of Medicine, National Cheng Kung University Hospital, National Cheng Kung University, Tainan, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0000-0002-8763-4609",
+    "campuses": [],
+    "emails": [],
+    "position": 4,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Chen-Yi Yang",
+    "last": "Yang",
+    "fore": "Chen-Yi",
+    "initials": "CY",
+    "affiliations": [
+     "Institute of Clinical Pharmacy and Pharmaceutical Sciences, College of Medicine, National Cheng Kung University, Tainan, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0000-0002-2107-3407",
+    "campuses": [],
+    "emails": [],
+    "position": 5,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Yi-Hsin Chang",
+    "last": "Chang",
+    "fore": "Yi-Hsin",
+    "initials": "YH",
+    "affiliations": [
+     "Institute of Clinical Pharmacy and Pharmaceutical Sciences, College of Medicine, National Cheng Kung University, Tainan, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0009-0003-0948-8508",
+    "campuses": [],
+    "emails": [],
+    "position": 6,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Huang-Tz Ou",
+    "last": "Ou",
+    "fore": "Huang-Tz",
+    "initials": "HT",
+    "affiliations": [
+     "Institute of Clinical Pharmacy and Pharmaceutical Sciences, College of Medicine, National Cheng Kung University, Tainan, Taiwan; Department of Pharmacy, College of Medicine, National Cheng Kung University, Tainan, Taiwan. Electronic address: huangtz@mail.ncku.edu.tw."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": true,
+    "orcid": "0000-0002-5475-7848",
+    "campuses": [],
+    "emails": [
+     "huangtz@mail.ncku.edu.tw."
+    ],
+    "position": 7,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": true
+   },
+   {
+    "name": "Wei-Hung Lin",
+    "last": "Lin",
+    "fore": "Wei-Hung",
+    "initials": "WH",
+    "affiliations": [
+     "Department of Internal Medicine, College of Medicine, National Cheng Kung University Hospital, National Cheng Kung University, Tainan, Taiwan. Electronic address: dindonwhlin@hotmail.com."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": true,
+    "orcid": "0000-0003-3690-627X",
+    "campuses": [],
+    "emails": [
+     "dindonwhlin@hotmail.com."
+    ],
+    "position": 8,
+    "is_first": false,
+    "is_last": true,
+    "is_corresponding": true
+   }
+  ],
+  "ext": {
+   "pmc_status": "",
+   "openalex_status": "ok",
+   "publisher": "Elsevier BV",
+   "citations": 0,
+   "openalex_citations": 0,
+   "impact_factor": 2.75,
+   "pmcid_used": "",
+   "unmatched": []
+  },
+  "corresponding_method": "openalex",
+  "corresponding_source": "OpenAlex",
+  "corresponding_agreement": "",
+  "publisher": "Elsevier BV",
+  "citations": 0,
+  "impact_factor_openalex": 2.75,
+  "impact_factor": 4.6,
+  "if_source": "JCR",
+  "jcr_quartile": "Q2",
+  "jcr_year": "",
+  "campuses": [
+   "花蓮慈濟醫院"
+  ],
+  "first_author": "Tzu-Shan Huang",
+  "first_author_campuses": [],
+  "corresponding_authors": [
+   "Huang-Tz Ou",
+   "Wei-Hung Lin"
+  ],
+  "corresponding_campuses": [],
+  "n_authors": 8,
+  "n_tzuchi_authors": 1,
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43126253/"
+ },
+ {
+  "pmid": "43120867",
+  "title": "Association of atypical antipsychotic use with mortality risk in patients with behavioural and psychological symptoms of dementia.",
+  "journal": "Journal of psychopharmacology (Oxford, England)",
+  "journal_abbr": "J Psychopharmacol",
+  "year": "2026",
+  "month": "Dec",
+  "volume": "",
+  "issue": "",
+  "pages": "2698811261508005",
+  "doi": "10.1177/02698811261508005",
+  "pmc": "",
+  "entrez_date": "2026-12-02",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "authors": [
+   {
+    "name": "Chuan-Sheng Hung",
+    "last": "Hung",
+    "fore": "Chuan-Sheng",
+    "initials": "CS",
+    "affiliations": [
+     "Department of Computer Science and Engineering, National Sun Yat-sen University, Kaohsiung, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0009-0008-6290-0967",
+    "campuses": [],
+    "emails": [],
+    "position": 1,
+    "is_first": true,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Yang-Pei Chang",
+    "last": "Chang",
+    "fore": "Yang-Pei",
+    "initials": "YP",
+    "affiliations": [
+     "Department of Neurology, Kaohsiung Municipal Ta-Tung Hospital, Taiwan.",
+     "Department of Neurology, Kaohsiung Chang Gung Memorial Hospital, Taiwan.",
+     "College of Medicine, Chang Gung University, Taoyuan City, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0000-0002-1021-2643",
+    "campuses": [],
+    "emails": [],
+    "position": 2,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Chun-Hung Richard Lin",
+    "last": "Lin",
+    "fore": "Chun-Hung Richard",
+    "initials": "CR",
+    "affiliations": [
+     "Department of Computer Science and Engineering, National Sun Yat-sen University, Kaohsiung, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0000-0003-0840-394X",
+    "campuses": [],
+    "emails": [],
+    "position": 3,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Chun-Liong Tung",
+    "last": "Tung",
+    "fore": "Chun-Liong",
+    "initials": "CL",
+    "affiliations": [
+     "Department of Psychiatry, Dalin Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation, Chiayi, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0000-0003-4472-6228",
+    "campuses": [
+     "大林慈濟醫院"
+    ],
+    "emails": [],
+    "position": 4,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Tsung-Huang Tsai",
+    "last": "Tsai",
+    "fore": "Tsung-Huang",
+    "initials": "TH",
+    "affiliations": [
+     "Department of Psychiatry, Dalin Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation, Chiayi, Taiwan.",
+     "Department of Criminology, National Chung Cheng University, Chiayi, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "",
+    "campuses": [
+     "大林慈濟醫院"
+    ],
+    "emails": [],
+    "position": 5,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Ya-Lan Chu",
+    "last": "Chu",
+    "fore": "Ya-Lan",
+    "initials": "YL",
+    "affiliations": [
+     "Department of Pharmacy, Dalin Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation, Chiayi, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "",
+    "campuses": [
+     "大林慈濟醫院"
+    ],
+    "emails": [],
+    "position": 6,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Ya-Hui Yang",
+    "last": "Yang",
+    "fore": "Ya-Hui",
+    "initials": "YH",
+    "affiliations": [
+     "Department of Long-Term Care and Health Management, Cheng Shiu University, Kaohsiung, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "",
+    "campuses": [],
+    "emails": [],
+    "position": 7,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Pei-Shan Ho",
+    "last": "Ho",
+    "fore": "Pei-Shan",
+    "initials": "PS",
+    "affiliations": [
+     "Department of Medical Research, Kaohsiung Medical University Hospital, Kaohsiung Medical University, Taiwan.",
+     "Department of Oral Hygiene, College of Dental Medicine, Kaohsiung Medical University, Taiwan."
+    ],
+    "orcid_pubmed": "",
+    "corr_pmc": false,
+    "corr_openalex": false,
+    "orcid": "0000-0002-0860-1690",
+    "campuses": [],
+    "emails": [],
+    "position": 8,
+    "is_first": false,
+    "is_last": false,
+    "is_corresponding": false
+   },
+   {
+    "name": "Jui-Hsiu Tsai",
+    "last": "Tsai",
+    "fore": "Jui-Hsiu",
+    "initials": "JH",
+    "affiliations": [
+     "Department of Psychiatry, Dalin Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation, Chiayi, Taiwan.",
+     "School of Medicine, Tzu Chi University, Hualien, Taiwan.",
+     "Department of Epidemiology of Aging, National Center for Geriatrics and Gerontology, Aichi, Japan."
+    ],
+    "orcid_pubmed": "0000-0001-7335-4131",
+    "corr_pmc": false,
+    "corr_openalex": true,
+    "orcid": "0000-0001-7335-4131",
+    "campuses": [
+     "大林慈濟醫院",
+     "慈濟大學"
+    ],
+    "emails": [],
+    "position": 9,
+    "is_first": false,
+    "is_last": true,
+    "is_corresponding": true
+   }
+  ],
+  "ext": {
+   "pmc_status": "",
+   "openalex_status": "ok",
+   "publisher": "SAGE Publications",
+   "citations": 0,
+   "openalex_citations": 0,
+   "impact_factor": 6.76,
+   "pmcid_used": "",
+   "unmatched": []
+  },
+  "corresponding_method": "openalex",
+  "corresponding_source": "OpenAlex",
+  "corresponding_agreement": "",
+  "publisher": "SAGE Publications",
+  "citations": 0,
+  "impact_factor_openalex": 6.76,
+  "impact_factor": 6.76,
+  "if_source": "OpenAlex近似",
+  "jcr_quartile": "",
+  "jcr_year": "",
+  "campuses": [
+   "大林慈濟醫院",
+   "慈濟大學"
+  ],
+  "first_author": "Chuan-Sheng Hung",
+  "first_author_campuses": [],
+  "corresponding_authors": [
+   "Jui-Hsiu Tsai"
+  ],
+  "corresponding_campuses": [
+   "大林慈濟醫院",
+   "慈濟大學"
+  ],
+  "n_authors": 9,
+  "n_tzuchi_authors": 4,
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120867/"
+ },
+ {
   "pmid": "43106982",
   "title": "Author's reply to the letter to the editor by Wang: Statistical inconsistencies in a TriNetX study of semaglutide and gliflozins in patients with obesity and type 2 diabetes.",
   "journal": "Therapeutic advances in endocrinology and metabolism",
@@ -6019,7 +6470,7 @@
     ],
     "orcid_pubmed": "0000-0002-6061-5168",
     "corr_pmc": false,
-    "corr_openalex": false,
+    "corr_openalex": true,
     "orcid": "0000-0002-6061-5168",
     "campuses": [],
     "emails": [],
@@ -6031,7 +6482,7 @@
   ],
   "ext": {
    "pmc_status": "",
-   "openalex_status": "nocorr",
+   "openalex_status": "ok",
    "publisher": "American Society of Clinical Oncology (ASCO)",
    "citations": 0,
    "openalex_citations": 0,
@@ -6039,8 +6490,8 @@
    "pmcid_used": "",
    "unmatched": []
   },
-  "corresponding_method": "last_author",
-  "corresponding_source": "末位作者(推定)",
+  "corresponding_method": "openalex",
+  "corresponding_source": "OpenAlex",
   "corresponding_agreement": "",
   "publisher": "American Society of Clinical Oncology (ASCO)",
   "citations": 0,
@@ -10469,7 +10920,7 @@
     ],
     "orcid_pubmed": "0000-0002-6061-5168",
     "corr_pmc": false,
-    "corr_openalex": false,
+    "corr_openalex": true,
     "orcid": "0000-0002-6061-5168",
     "campuses": [],
     "emails": [],
@@ -10481,7 +10932,7 @@
   ],
   "ext": {
    "pmc_status": "",
-   "openalex_status": "nocorr",
+   "openalex_status": "ok",
    "publisher": "American Society of Clinical Oncology (ASCO)",
    "citations": 1,
    "openalex_citations": 3,
@@ -10489,8 +10940,8 @@
    "pmcid_used": "",
    "unmatched": []
   },
-  "corresponding_method": "last_author",
-  "corresponding_source": "末位作者(推定)",
+  "corresponding_method": "openalex",
+  "corresponding_source": "OpenAlex",
   "corresponding_agreement": "",
   "publisher": "American Society of Clinical Oncology (ASCO)",
   "citations": 1,
@@ -10561,7 +11012,7 @@
     ],
     "orcid_pubmed": "",
     "corr_pmc": false,
-    "corr_openalex": false,
+    "corr_openalex": true,
     "orcid": "0000-0002-9458-5665",
     "campuses": [
      "台北慈濟醫院"
@@ -10577,7 +11028,7 @@
   ],
   "ext": {
    "pmc_status": "",
-   "openalex_status": "nocorr",
+   "openalex_status": "ok",
    "publisher": "S. Karger AG",
    "citations": 1,
    "openalex_citations": 1,
@@ -10585,8 +11036,8 @@
    "pmcid_used": "",
    "unmatched": []
   },
-  "corresponding_method": "pubmed_email",
-  "corresponding_source": "PubMed e-mail",
+  "corresponding_method": "openalex",
+  "corresponding_source": "OpenAlex",
   "corresponding_agreement": "",
   "publisher": "S. Karger AG",
   "citations": 1,
@@ -10781,7 +11232,7 @@
    "openalex_status": "nocorr",
    "publisher": "Georg Thieme Verlag KG",
    "citations": 1,
-   "openalex_citations": 3,
+   "openalex_citations": 2,
    "impact_factor": 3.79,
    "pmcid_used": "",
    "unmatched": []
@@ -15696,7 +16147,7 @@
    "openalex_status": "nocorr",
    "publisher": "American Medical Association (AMA)",
    "citations": 45,
-   "openalex_citations": 42,
+   "openalex_citations": 45,
    "impact_factor": 5.26,
    "pmcid_used": "PMC12177727",
    "unmatched": []
@@ -17907,7 +18358,7 @@
     ],
     "orcid_pubmed": "",
     "corr_pmc": true,
-    "corr_openalex": false,
+    "corr_openalex": true,
     "orcid": "0000-0003-1688-1685",
     "corr_email": "yunanhuang83@gmail.com",
     "campuses": [],
@@ -17930,7 +18381,7 @@
     ],
     "orcid_pubmed": "",
     "corr_pmc": true,
-    "corr_openalex": false,
+    "corr_openalex": true,
     "orcid": "0000-0003-4174-5036",
     "corr_email": "yunanhuang83@gmail.com",
     "campuses": [],
@@ -17945,7 +18396,7 @@
   ],
   "ext": {
    "pmc_status": "ok",
-   "openalex_status": "nocorr",
+   "openalex_status": "ok",
    "publisher": "International Institute of Anticancer Research",
    "citations": 0,
    "openalex_citations": 1,
@@ -17955,7 +18406,7 @@
   },
   "corresponding_method": "pmc",
   "corresponding_source": "PMC全文",
-  "corresponding_agreement": "",
+  "corresponding_agreement": "一致",
   "publisher": "International Institute of Anticancer Research",
   "citations": 0,
   "impact_factor_openalex": 2.26,
