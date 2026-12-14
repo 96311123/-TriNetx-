@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T08:01:25+00:00",
+ "generated_at": "2026-12-14T13:59:24+00:00",
  "query": "(Tzu Chi[ad] OR \"Buddhist Tzu Chi\"[ad] OR \"Tzu-Chi\"[ad] OR \"Dalin Tzu Chi\"[ad] OR \"Taipei Tzu Chi\"[ad] OR \"Hualien Tzu Chi\"[ad] OR \"Tzu Chi University\"[ad] OR \"Tzu Chi Medical Foundation\"[ad]) AND (TriNetX[tiab] OR \"TriNetX\"[All Fields] OR \"TriNetX Research Network\"[tiab])",
  "query_translation": "(\"Tzu-Chi\"[Affiliation] OR \"Buddhist Tzu Chi\"[Affiliation] OR \"Tzu-Chi\"[Affiliation] OR \"Dalin Tzu Chi\"[Affiliation] OR \"Taipei Tzu Chi\"[Affiliation] OR \"Hualien Tzu Chi\"[Affiliation] OR \"Tzu Chi University\"[Affiliation] OR \"Tzu Chi Medical Foundation\"[Affiliation]) AND (\"TriNetX\"[Title/Abstract] OR \"TriNetX\"[All Fields] OR \"TriNetX Research Network\"[Title/Abstract])",
- "pubmed_count": 123,
- "n_articles": 123,
- "n_tzu_chi_university": 30,
+ "pubmed_count": 124,
+ "n_articles": 124,
+ "n_tzu_chi_university": 31,
  "campus_table": [
   {
    "campus": "花蓮慈濟醫院",
@@ -29,17 +29,17 @@
   },
   {
    "campus": "台中慈濟醫院",
-   "articles": 18,
+   "articles": 19,
    "first_author_articles": 1,
    "corresponding_author_articles": 12,
-   "author_slots": 19
+   "author_slots": 20
   },
   {
    "campus": "慈濟大學",
-   "articles": 30,
+   "articles": 31,
    "first_author_articles": 15,
    "corresponding_author_articles": 16,
-   "author_slots": 62
+   "author_slots": 63
   }
  ],
  "by_year": [
@@ -57,7 +57,7 @@
   },
   {
    "year": "2026",
-   "articles": 84
+   "articles": 85
   }
  ],
  "top_journals": [
@@ -130,7 +130,7 @@
   },
   {
    "source": "OpenAlex",
-   "articles": 63
+   "articles": 64
   },
   {
    "source": "末位作者(推定)",
